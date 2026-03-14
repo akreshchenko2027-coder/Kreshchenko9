@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+
+  <property name="windowTitle">
+   <string>TypingTrainer</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <!-- Текст тренування -->
+    <item>
+     <widget class="QLabel" name="textLabel">
+      <property name="text">
+       <string>Typing Trainer</string>
+      </property>
+
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+
+      <property name="textFormat">
+       <enum>Qt::RichText</enum>
+      </property>
+
+      <property name="styleSheet">
+       <string>
+font-size:22px;
+padding:20px;
+background:white;
+border:1px solid gray;
+       </string>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Клавіатура -->
+    <item>
+     <widget class="QWidget" name="keyboardWidget">
+
+      <layout class="QGridLayout" name="gridLayout">
+
+       <!-- Row 1 -->
+       <item row="0" column="0"><widget class="QPushButton" name="key_Q"><property name="text"><string>Q</string></property></widget></item>
+       <item row="0" column="1"><widget class="QPushButton" name="key_W"><property name="text"><string>W</string></property></widget></item>
+       <item row="0" column="2"><widget class="QPushButton" name="key_E"><property name="text"><string>E</string></property></widget></item>
+       <item row="0" column="3"><widget class="QPushButton" name="key_R"><property name="text"><string>R</string></property></widget></item>
+       <item row="0" column="4"><widget class="QPushButton" name="key_T"><property name="text"><string>T</string></property></widget></item>
+       <item row="0" column="5"><widget class="QPushButton" name="key_Y"><property name="text"><string>Y</string></property></widget></item>
+       <item row="0" column="6"><widget class="QPushButton" name="key_U"><property name="text"><string>U</string></property></widget></item>
+       <item row="0" column="7"><widget class="QPushButton" name="key_I"><property name="text"><string>I</string></property></widget></item>
+       <item row="0" column="8"><widget class="QPushButton" name="key_O"><property name="text"><string>O</string></property></widget></item>
+       <item row="0" column="9"><widget class="QPushButton" name="key_P"><property name="text"><string>P</string></property></widget></item>
+
+       <!-- Row 2 -->
+       <item row="1" column="0"><widget class="QPushButton" name="key_A"><property name="text"><string>A</string></property></widget></item>
+       <item row="1" column="1"><widget class="QPushButton" name="key_S"><property name="text"><string>S</string></property></widget></item>
+       <item row="1" column="2"><widget class="QPushButton" name="key_D"><property name="text"><string>D</string></property></widget></item>
+       <item row="1" column="3"><widget class="QPushButton" name="key_F"><property name="text"><string>F</string></property></widget></item>
+       <item row="1" column="4"><widget class="QPushButton" name="key_G"><property name="text"><string>G</string></property></widget></item>
+       <item row="1" column="5"><widget class="QPushButton" name="key_H"><property name="text"><string>H</string></property></widget></item>
+       <item row="1" column="6"><widget class="QPushButton" name="key_J"><property name="text"><string>J</string></property></widget></item>
+       <item row="1" column="7"><widget class="QPushButton" name="key_K"><property name="text"><string>K</string></property></widget></item>
+       <item row="1" column="8"><widget class="QPushButton" name="key_L"><property name="text"><string>L</string></property></widget></item>
+
+       <!-- Row 3 -->
+       <item row="2" column="0"><widget class="QPushButton" name="key_Z"><property name="text"><string>Z</string></property></widget></item>
+       <item row="2" column="1"><widget class="QPushButton" name="key_X"><property name="text"><string>X</string></property></widget></item>
+       <item row="2" column="2"><widget class="QPushButton" name="key_C"><property name="text"><string>C</string></property></widget></item>
+       <item row="2" column="3"><widget class="QPushButton" name="key_V"><property name="text"><string>V</string></property></widget></item>
+       <item row="2" column="4"><widget class="QPushButton" name="key_B"><property name="text"><string>B</string></property></widget></item>
+       <item row="2" column="5"><widget class="QPushButton" name="key_N"><property name="text"><string>N</string></property></widget></item>
+       <item row="2" column="6"><widget class="QPushButton" name="key_M"><property name="text"><string>M</string></property></widget></item>
+
+      </layout>
+
+     </widget>
+    </item>
+
+   </layout>
+
+  </widget>
+
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>
